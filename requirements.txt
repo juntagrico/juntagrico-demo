@@ -1,2 +1,2 @@
 juntagrico~=2.0.0
-juntagrico-billing~=2.0.1
+juntagrico-billing~=2.1.1
